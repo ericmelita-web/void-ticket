@@ -1,0 +1,71 @@
+{
+  "opening": [
+    "./audio/routeman/opening_0.mp3",
+    "./audio/routeman/opening_1.mp3",
+    "./audio/routeman/opening_2.mp3",
+    "./audio/routeman/opening_3.mp3"
+  ],
+  "barks": {
+    "deadlineStart": [
+      "./audio/routeman/deadlineStart_0.mp3",
+      "./audio/routeman/deadlineStart_1.mp3",
+      "./audio/routeman/deadlineStart_2.mp3",
+      "./audio/routeman/deadlineStart_3.mp3"
+    ],
+    "bigCashOut": [
+      "./audio/routeman/bigCashOut_0.mp3",
+      "./audio/routeman/bigCashOut_1.mp3",
+      "./audio/routeman/bigCashOut_2.mp3",
+      "./audio/routeman/bigCashOut_3.mp3"
+    ],
+    "closeCall": [
+      "./audio/routeman/closeCall_0.mp3",
+      "./audio/routeman/closeCall_1.mp3",
+      "./audio/routeman/closeCall_2.mp3",
+      "./audio/routeman/closeCall_3.mp3"
+    ],
+    "voidBust": [
+      "./audio/routeman/voidBust_0.mp3",
+      "./audio/routeman/voidBust_1.mp3",
+      "./audio/routeman/voidBust_2.mp3",
+      "./audio/routeman/voidBust_3.mp3"
+    ],
+    "backroomShop": [
+      "./audio/routeman/backroomShop_0.mp3",
+      "./audio/routeman/backroomShop_1.mp3",
+      "./audio/routeman/backroomShop_2.mp3",
+      "./audio/routeman/backroomShop_3.mp3"
+    ]
+  },
+  "endings": {
+    "pay_the_route": "./audio/routeman/ending_pay_the_route.mp3",
+    "take_the_keys": "./audio/routeman/ending_take_the_keys.mp3",
+    "dawn_never_comes": "./audio/routeman/ending_dawn_never_comes.mp3"
+  },
+  "byText": {
+    "Door locked at three sharp, kid. Glass is inch-thick, so save your knuckles.": "./audio/routeman/opening_0.mp3",
+    "Check the tray. First roll is on the house, and the receipt tells you what you owe by the bell.": "./audio/routeman/opening_1.mp3",
+    "Scratch clean, watch for Voids, and keep your change for the backroom shelf.": "./audio/routeman/opening_2.mp3",
+    "Clear the balance before six and I buzz you out. Miss it, and you keep the stool.": "./audio/routeman/opening_3.mp3",
+    "Fresh roll in the tray, new number on the tape. Clock does not care how tired your thumb is.": "./audio/routeman/deadlineStart_0.mp3",
+    "Terminal just bumped your tab, kid. Get scratching before the ink dries.": "./audio/routeman/deadlineStart_1.mp3",
+    "Another hour gone and the interstate is still empty. Feed the drawer.": "./audio/routeman/deadlineStart_2.mp3",
+    "Tighter quota this round, same dull coin. Let us see if your luck holds past four.": "./audio/routeman/deadlineStart_3.mp3",
+    "Well look at that, actual paper under the dust. Do not spend it all on bad habits.": "./audio/routeman/bigCashOut_0.mp3",
+    "Nice pull, kid. Keep scratching like that and you might see daylight after all.": "./audio/routeman/bigCashOut_1.mp3",
+    "Terminal choked on that payout. Somebody printed a sloppy batch tonight.": "./audio/routeman/bigCashOut_2.mp3",
+    "Heavy stack for a three AM booth. Slide it in before the foil cools off.": "./audio/routeman/bigCashOut_3.mp3",
+    "One ticket left on the core, and the tray is still light. Make this scratch count.": "./audio/routeman/closeCall_0.mp3",
+    "Paper core is showing, kid. Either this last card pays the slip or the lock stays red.": "./audio/routeman/closeCall_1.mp3",
+    "Down to the stub and the buzzer is warming up. Steady hand now.": "./audio/routeman/closeCall_2.mp3",
+    "Last square on the roll. Funny how loud the fluorescent tube gets right here.": "./audio/routeman/closeCall_3.mp3",
+    "Black box under the silver. That wipes the board clean, kid.": "./audio/routeman/voidBust_0.mp3",
+    "Hit a Void. Sweep the foil off the counter and start praying to the next roll.": "./audio/routeman/voidBust_1.mp3",
+    "Wrong square, wrong night. Funny how quick a good streak turns into lint.": "./audio/routeman/voidBust_2.mp3",
+    "Void ate your payout whole. Told you those off-book rolls bite back.": "./audio/routeman/voidBust_3.mp3",
+    "Backroom shelf is open for sixty seconds. Buy what helps you survive the next slip.": "./audio/routeman/backroomShop_0.mp3",
+    "Take a look behind the register. Cheap junk in daylight, priceless at four in the morning.": "./audio/routeman/backroomShop_1.mp3",
+    "Spend a little now or bleed a lot later. Everything on that rack is final sale.": "./audio/routeman/backroomShop_2.mp3",
+    "Left a few tools by the mop sink. Pick fast, the terminal is already printing.": "./audio/routeman/backroomShop_3.mp3"
+  }
+}
