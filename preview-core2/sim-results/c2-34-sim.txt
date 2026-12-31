@@ -1,0 +1,53 @@
+Simulating 3000 blind runs per play style across 5 levels...
+
+=== LEVEL 1: THE FIRST TAB (STANDARD BOOTH) — debts=[250,603,1210], tks=4, pen=85 ===
+  careful              win=35.9%    debt1=88.7%   debt2=66.5% (d2|d1=74.9%)    avgScr=3.59   bust=32.8%
+  reckless             win=18.9%    debt1=77.2%   debt2=47.1% (d2|d1=61%)      avgScr=4.13   bust=63.8%
+  timid                win=11.5%    debt1=81.4%   debt2=46.9% (d2|d1=57.7%)    avgScr=2.85   bust=25.9%
+  random               win=1.3%     debt1=51.4%   debt2=10.5% (d2|d1=20.4%)    avgScr=2.47   bust=32.5%
+  careful-tipper       win=38.8%    debt1=89.8%   debt2=70% (d2|d1=78%)        avgScr=3.59   bust=31.1%
+  careful-non-tipper   win=35.9%    debt1=88.7%   debt2=66.5% (d2|d1=74.9%)    avgScr=3.59   bust=32.8%
+  careful-threat       win=35.5%    debt1=89.2%   debt2=66.3% (d2|d1=74.3%)    avgScr=3.79   bust=35.1%
+  Blind Careful vs Reckless gap: +17.0 pts
+
+=== LEVEL 2: HEAVY INTEREST (STEEP VOID PENALTY) — debts=[258,610,1220], tks=4, pen=110 ===
+  careful              win=35%      debt1=88.3%   debt2=67.2% (d2|d1=76.2%)    avgScr=3.6    bust=32.4%
+  reckless             win=18.8%    debt1=73.6%   debt2=44.6% (d2|d1=60.6%)    avgScr=4.3    bust=68%
+  timid                win=11.1%    debt1=79.4%   debt2=44.2% (d2|d1=55.6%)    avgScr=2.87   bust=26%
+  random               win=0.9%     debt1=48.7%   debt2=9.1% (d2|d1=18.8%)     avgScr=2.44   bust=31.6%
+  careful-tipper       win=37.3%    debt1=89.3%   debt2=68% (d2|d1=76.1%)      avgScr=3.62   bust=31.1%
+  careful-non-tipper   win=35%      debt1=88.3%   debt2=67.2% (d2|d1=76.2%)    avgScr=3.6    bust=32.4%
+  careful-threat       win=34.1%    debt1=86.9%   debt2=64.4% (d2|d1=74.2%)    avgScr=3.81   bust=35.3%
+  Blind Careful vs Reckless gap: +16.2 pts
+
+=== LEVEL 3: SHORT STACK (FEWER TICKETS) — debts=[215,535,1035], tks=3, pen=65 ===
+  careful              win=35.2%    debt1=86.7%   debt2=64.4% (d2|d1=74.3%)    avgScr=3.55   bust=32%
+  reckless             win=17.5%    debt1=71%     debt2=43.7% (d2|d1=61.6%)    avgScr=4.31   bust=67.6%
+  timid                win=13%      debt1=77.1%   debt2=36.8% (d2|d1=47.8%)    avgScr=2.84   bust=26.8%
+  random               win=0.9%     debt1=43%     debt2=10.4% (d2|d1=24.2%)    avgScr=2.39   bust=32.7%
+  careful-tipper       win=36.4%    debt1=87.9%   debt2=65.7% (d2|d1=74.8%)    avgScr=3.57   bust=31%
+  careful-non-tipper   win=35.2%    debt1=86.7%   debt2=64.4% (d2|d1=74.3%)    avgScr=3.55   bust=32%
+  careful-threat       win=34.3%    debt1=85.9%   debt2=63.4% (d2|d1=73.8%)    avgScr=3.75   bust=34.6%
+  Blind Careful vs Reckless gap: +17.7 pts
+
+=== LEVEL 4: WET INK (CENTER INKED) — debts=[278,682,1330], tks=4, pen=65 ===
+  careful              win=31.4%    debt1=90%     debt2=63.7% (d2|d1=70.7%)    avgScr=3.61   bust=36.1%
+  reckless             win=11.5%    debt1=66.2%   debt2=32.9% (d2|d1=49.7%)    avgScr=3.77   bust=74.4%
+  timid                win=7.7%     debt1=76.4%   debt2=36.1% (d2|d1=47.2%)    avgScr=2.86   bust=27.5%
+  random               win=0.9%     debt1=43.6%   debt2=8.6% (d2|d1=19.8%)     avgScr=2.2    bust=43%
+  careful-tipper       win=30.4%    debt1=87.3%   debt2=63.3% (d2|d1=72.5%)    avgScr=3.58   bust=35.1%
+  careful-non-tipper   win=31.4%    debt1=90%     debt2=63.7% (d2|d1=70.7%)    avgScr=3.61   bust=36.1%
+  careful-threat       win=31.6%    debt1=88.5%   debt2=62.9% (d2|d1=71.1%)    avgScr=3.66   bust=36.3%
+  Blind Careful vs Reckless gap: +19.9 pts
+
+=== LEVEL 5: TWO IN THE DARK (DOUBLE BASE VOIDS) — debts=[170,430,1030], tks=6, pen=45 ===
+  careful              win=29.3%    debt1=89%     debt2=66% (d2|d1=74.2%)      avgScr=2.83   bust=47%
+  reckless             win=14.8%    debt1=74.6%   debt2=42.3% (d2|d1=56.7%)    avgScr=3.04   bust=79.6%
+  timid                win=11%      debt1=83.1%   debt2=47.7% (d2|d1=57.4%)    avgScr=2.43   bust=39.9%
+  random               win=3.8%     debt1=64.4%   debt2=23.7% (d2|d1=36.8%)    avgScr=1.95   bust=52.1%
+  careful-tipper       win=27.7%    debt1=84.9%   debt2=61.5% (d2|d1=72.4%)    avgScr=2.84   bust=46.8%
+  careful-non-tipper   win=29.3%    debt1=89%     debt2=66% (d2|d1=74.2%)      avgScr=2.83   bust=47%
+  careful-threat       win=27.7%    debt1=88.4%   debt2=64.1% (d2|d1=72.5%)    avgScr=2.88   bust=47.8%
+  Blind Careful vs Reckless gap: +14.5 pts
+
+SHARED NEAR-MISS CHECK: PASS got=[false,false,true,false,true,false] want=[false,false,true,false,true,false]
