@@ -1,0 +1,14 @@
+Void Ticket credits
+
+Fonts
+- Patrick Hand, SIL Open Font License 1.1. See fonts/PatrickHand-OFL.txt.
+- Bebas Neue, SIL Open Font License 1.1. See fonts/BebasNeue-OFL.txt.
+- Courier Prime, SIL Open Font License 1.1. See fonts/CourierPrime-OFL.txt.
+- Permanent Marker, Apache License 2.0. See fonts/PermanentMarker-LICENSE.txt.
+- Special Elite, Apache License 2.0. See fonts/SpecialElite-LICENSE.txt.
+
+Audio
+The slots audio is original synthesis.
+
+Art
+The art is original.
